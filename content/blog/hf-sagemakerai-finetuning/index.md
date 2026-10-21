@@ -1,7 +1,7 @@
 ---
 title: "How I Fine-Tuned Llama 3.1 for Semiconductor Knowledge with QLoRA, Hugging Face, and Amazon SageMaker AI"
 date: 2026-07-18
-description: "A walkthrough of fine-tuning Llama 3.1 for semiconductor knowledge using QLoRA and SageMaker."
+description: "Step-by-step guide to fine-tuning Llama 3.1 8B for semiconductor knowledge using QLoRA, Hugging Face, and Amazon SageMaker AI."
 tags: ["python", "artificial-intelligence", "machine-learning", "LLM"]
 categories: ["Engineering"]
 image: "fine-tuning-hf-sm-qlora.jpg"

@@ -1,7 +1,7 @@
 ---
 title: "Typed decisions in front of an LLM with Strands"
 date: 2026-09-21
-description: ""
+description: "How to build typed decision layers in front of an LLM using Strands Harness, Jev, and LangChain. Demos from WeAreDevelopers World Congress and AGNTCon+MCPCon 2026."
 tags: ["conference", "developer-community", "career", "events", "strands", "jev", "langchain"]
 categories: ["Engineering"]
 ---
@@ -17,4 +17,4 @@ This was a demo made for the WeAreDevelopers World Congress North America 2026.<
 
 ## Additional References
 - [Building a Harness with Jev](https://www.langchain.com/blog/building-a-harness-with-jev)
-- [Jev on AWS](https://builder.aws.com/content/3K0rpiZCCJzqYrmxpWFuJtGotsx/jev-on-aws-building-fast-ai-decision-layers-with-aws) - shoutout to Nitin Eusebius, my esteemed colleague
+- [Jev on AWS](https://builder.aws.com/content/3K0rpiZCCJzqYrmxpWFuJtGotsx/jev-on-aws-building-fast-ai-decision-layers-with-aws)

@@ -1,7 +1,7 @@
 ---
 title: "First Entry: Launching the Ecosystem"
 date: 2026-06-23
-description: "Getting the site off the ground."
+description: "The first post launching this Hugo-powered engineering and personal blog, covering Python, DevOps, and cross-disciplinary projects."
 tags: ["python", "devops"]
 categories: ["Engineering"]
 images:

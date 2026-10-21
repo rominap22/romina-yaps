@@ -1,7 +1,7 @@
 ---
 title: "Gut Health"
 date: 2026-10-03
-description: "Notes from the Mel Robbins and Dr. Rajsree interview and my RD/RDN."
+description: "Gut health tips on digestion, motility, and an anti-inflammatory diet, from a registered dietitian and Dr. Rajsree's interview on the Mel Robbins Podcast."
 tags: ["nutrition", "gut-health"]
 ---
 

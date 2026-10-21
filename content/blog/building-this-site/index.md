@@ -1,7 +1,7 @@
 ---
 title: "How I Built This Site"
 date: 2026-07-12
-description: "Hugo + Hextra + Dev Containers + GitHub Pages + Claude Code."
+description: "How to build a personal site with Hugo, the Hextra theme, Dev Containers, and GitHub Pages, deployed via GitHub Actions with Claude Code assistance."
 tags: ["hugo", "github-pages", "claude-code", "devops", "containers", "ci-cd"]
 categories: ["Engineering"]
 ---

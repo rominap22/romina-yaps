@@ -1,7 +1,7 @@
 ---
 title: "All About Llama 3.2 1B"
 date: 2026-10-14
-description: "My own learnings of Llama 3.2 1B with its standout features."
+description: "A beginner-friendly guide to Llama 3.2 1B Instruct, explaining its autoregressive decoder architecture and key LLM terminology in simple terms."
 tags: ["llama", "artificial-intelligence", "machine-learning", "hugging-face", "LLM", "open-source"]
 categories: ["Engineering"]
 ---
