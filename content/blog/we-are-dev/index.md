@@ -1,0 +1,20 @@
+---
+title: "Typed decisions in front of an LLM with Strands"
+date: 2026-09-21
+description: ""
+tags: ["conference", "developer-community", "career", "events", "strands", "jev", "langchain"]
+categories: ["Engineering"]
+---
+
+## [Strands Harness](https://strandsagents.com/docs/user-guide/harness/) + [Strands Decider](https://strandsagents.com/blog/introducing-strands-decider/) + [LangChain](https://www.langchain.com/)
+- coming soon for AGNTCon+MCPCon 2026
+
+
+## [Strands Harness](https://strandsagents.com/docs/user-guide/harness/) + [Jev](https://typesafe.ai/blog/introducing-system-one-models-and-jev) + [LangChain](https://www.langchain.com/)
+![WeAreDev](wearedev2.png)
+This was a demo made for the WeAreDevelopers World Congress North America 2026.<br>
+[Repo link](https://github.com/rominap22/strandsharness-langchain-jev)
+
+## Additional References
+- [Building a Harness with Jev](https://www.langchain.com/blog/building-a-harness-with-jev)
+- [Jev on AWS](https://builder.aws.com/content/3K0rpiZCCJzqYrmxpWFuJtGotsx/jev-on-aws-building-fast-ai-decision-layers-with-aws) - shoutout to Nitin Eusebius, my esteemed colleague
