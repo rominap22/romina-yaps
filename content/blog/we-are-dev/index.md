@@ -7,8 +7,9 @@ categories: ["Engineering"]
 ---
 
 ## [Strands Harness](https://strandsagents.com/docs/user-guide/harness/) + [Strands Decider](https://strandsagents.com/blog/introducing-strands-decider/) + [LangChain](https://www.langchain.com/)
-- coming soon for AGNTCon+MCPCon 2026
-
+![AGNTCon+MCPCon](agntcon.png)
+This is the modified repo from below's WeAreDev conference to include Strands Decider for AGNTCon+MCPCon 2026.<br>
+[Repo link](https://github.com/rominap22/strandsharness-langchain-jev)
 
 ## [Strands Harness](https://strandsagents.com/docs/user-guide/harness/) + [Jev](https://typesafe.ai/blog/introducing-system-one-models-and-jev) + [LangChain](https://www.langchain.com/)
 ![WeAreDev](wearedev2.png)
