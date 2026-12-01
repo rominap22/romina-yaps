@@ -5,39 +5,37 @@ description: "My notes from the AWS re:Invent 2026 livestream, covering new rele
 tags: ["aws", "reinvent", "conference", "events", "artificial-intelligence", "machine-learning"]
 categories: ["Engineering"]
 ---
+<style>
+  /* Post-only table headers: soft, warm AWS-style orange */
+  .content th { background-color: #f7b267; color: #342f28; border-color: #e39a4c; }
+  :root.dark .content th { background-color: #a85d12; color: #fff7ed; border-color: #c2701c; }
+</style>
+
 ## A leader's guide to predicting and proving AI value
-AI Cost
-- visible
-    - model usage
-    - AI infrastructure
-    - people
-- not as visible
-    - data readiness
-    - integration
-    - security and compliance
-    - change management
-AI Levers
-- Personal
-    - right-size the model
-    - ask for concise ouputs
-    - retrieve, don't stuff
-    - metaprompt and plan first
-    - structured outputs
-    - reuse tested prompts
-    - watch your own usage
-    - start fresh sessions
-- Org
-    - batch inference
-    - distill/fine-tune
-    - cap agent loops
-    - route and cache
-    - match reasoning effort
-    - evaluation gates
-    - capacity model
-    - chargeback and stop criteria (per-agent budgets, stop rules set before launch)
-    - commercial terms
-    - budgets and alerts
-    - cost per outcome
+### AI Cost
+
+| Visible | Not as visible |
+|---------|----------------|
+| model usage | data readiness |
+| AI infrastructure | integration |
+| people | security and compliance |
+| | change management |
+
+### AI Levers
+
+| Personal | Org |
+|----------|-----|
+| right-size the model | batch inference |
+| ask for concise outputs | distill/fine-tune |
+| retrieve, don't stuff | cap agent loops |
+| metaprompt and plan first | route and cache |
+| structured outputs | match reasoning effort |
+| reuse tested prompts | evaluation gates |
+| watch your own usage | capacity model |
+| start fresh sessions | chargeback and stop criteria (per-agent budgets, stop rules set before launch) |
+| | commercial terms |
+| | budgets and alerts |
+| | cost per outcome |
 
 ## What AI can't automate
 - 
