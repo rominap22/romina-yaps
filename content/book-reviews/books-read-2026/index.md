@@ -29,7 +29,7 @@ Compiled from my participation in the [Santa Clara Library 26 in 2026 Reading Ch
 
 ### 3. Read a book a friend recommended to you
 
-<img class="book-review-cover" src="images/babel.jpg" alt="Cover of Babel by R. F. Kuang" loading="lazy" width="100" height="150">
+<img class="book-review-cover" src="images/babel.jpg" alt="Cover of Babel by R.F. Kuang" loading="lazy" width="100" height="150">
 
 **Book:** _Babel_ by R.F. Kuang<br>
 **Who Recommended It:** Garima<br>
@@ -81,7 +81,7 @@ Compiled from my participation in the [Santa Clara Library 26 in 2026 Reading Ch
 
 <img class="book-review-cover" src="images/atonement.jpg" alt="Cover of Atonement by Ian McEwan" loading="lazy" width="100" height="150">
 
-**Book:** Atonement by Ian McEwan<br>
+**Book:** _Atonement_ by Ian McEwan<br>
 **Who Recommended It:** Michelle<br>
 **Rating:** [Your rating]/5
 
@@ -91,7 +91,7 @@ Compiled from my participation in the [Santa Clara Library 26 in 2026 Reading Ch
 
 <img class="book-review-cover" src="images/principles-building-ai-agents.jpg" alt="Cover of Principles of Building AI Agents by Sam Bhagwat" loading="lazy" width="100" height="150">
 
-**Book:** Principles of Building AI Agents by Sam Bhagwat<br>
+**Book:** _Principles of Building AI Agents_ by Sam Bhagwat<br>
 **Who Recommended It:** myself<br>
 **Rating:** [Your rating]/5
 
@@ -163,7 +163,7 @@ Shoutout Green Apple Books in SF from where I got this book.
 
 <img class="book-review-cover" src="images/little-prince.jpg" alt="Cover of The Little Prince by Antoine de Saint-Exupery" loading="lazy" width="100" height="150">
 
-**Book:** _The Little Prince_ by Antoine de Saint-Exupery<br>
+**Book:** _The Little Prince_ by Antoine de Saint-Exupéry<br>
 **Who Recommended It:** Kota<br>
 **Rating:** [Your rating]/5
 
@@ -197,7 +197,7 @@ Shoutout Green Apple Books in SF from where I got this book.
 **Who Recommended It:** myself<br>
 **Rating:** [Your rating]/5
 
-[[Add your review here.]]
+[Add your review here.]
 
 ### 20. [Read a book that has been challenged or banned](https://sclibrary.bibliocommons.com/v2/list/display/1334494639/2980124847)
 
@@ -223,7 +223,7 @@ Shoutout Green Apple Books in SF from where I got this book.
 
 <img class="book-review-cover" src="images/forest-of-enchantments.jpg" alt="Cover of Forest of Enchantments by Chitra Banerjee Divakaruni" loading="lazy" width="100" height="150">
 
-**Book:** _Forest of Enchantments_ by Chitra Banerjee Divakaruni<br>
+**Book:** _The Forest of Enchantments_ by Chitra Banerjee Divakaruni<br>
 **Who Recommended It:** Noopur<br>
 **Rating:** [Your rating]/5
 
@@ -255,7 +255,7 @@ Shoutout Green Apple Books in SF from where I got this book.
 
 <img class="book-review-cover" src="images/savvy.jpg" alt="Cover of Savvy! by Alice Nagle and Luanne Tierney" loading="lazy" width="100" height="150">
 
-**Book:** _Savvy!_ by Alice Nagle, Luanna Tierney<br>
+**Book:** _Savvy!_ by Alice Nagle, Luanne Tierney<br>
 **Who Recommended It:** my dad, who knows Alice Nagle<br>
 **Rating:** [Your rating]/5
 
@@ -277,4 +277,4 @@ See [my Goodreads read shelf](https://www.goodreads.com/review/list/98337040?she
 
 ### Further Acknowledgements
 
-Thank you also to my friends who are not listed here for their recommendations. Those books are on my TBR and will be updated to a future book review post soon.
+Thank you also to my friends who are not listed here for their recommendations. Those books are on my TBR and will be added to a future book review post.

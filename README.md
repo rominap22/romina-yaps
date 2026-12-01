@@ -48,11 +48,12 @@ already inside the container.
 
 ---
 
-### Option B — Kiro IDE (or any editor without the Dev Containers extension)
+### Option B — Kiro IDE (or any editor, via the Dev Containers CLI)
 
-Kiro is built on VS Code but does **not** include the Microsoft Dev Containers extension,
-so there is no "Reopen in Container" button. Drive the container from the terminal using
-the Dev Containers CLI instead.
+Kiro is built on VS Code and supports **Dev Containers: Reopen in Container**, which works
+like Option A. Run it from a local window, not one already attached to the container, and
+make sure Kiro can find the `docker` binary (see Troubleshooting below). If you prefer the
+terminal, drive the container with the Dev Containers CLI instead.
 
 1. Open a terminal in Kiro (**Terminal → New Terminal**, or `` Ctrl+` ``). This is a *host*
    terminal.
@@ -91,6 +92,14 @@ inside the container.
 ---
 
 ## Troubleshooting
+
+### `Reopen in Container failed: Docker is not available`
+- If the window is already attached to the container (bottom-left shows "Dev Container"),
+  run **Dev Containers: Reopen Folder Locally** first, then reopen in the container.
+- If Docker Desktop is set to install CLI tools for the **User**, `docker` lives in
+  `~/.docker/bin`, which apps launched from the Dock can't see. Either switch Docker Desktop
+  to **System** (Settings → Advanced) or set `dev.containers.dockerPath` in the editor's
+  settings to the full path of `~/.docker/bin/docker`. Restart the editor afterward.
 
 ### `hugo: command not found`
 You are running `hugo` on the host. It only exists inside the container — use Option A or

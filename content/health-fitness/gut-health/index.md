@@ -5,7 +5,7 @@ description: "Gut health tips on digestion, motility, and an anti-inflammatory d
 tags: ["nutrition", "gut-health"]
 ---
 
-I had been experiencing some GI issues from stress in the past months and had to get rid of H. pylori in my system. Shoutout Fiona for the awesome recommendation for this interview episode from Mel Robbin's podcast. I also have notes from my personal RD/RDN, who has been invaluable for guiding me to modify my eating habits cleanly and appropriately.
+I had been experiencing some GI issues from stress in the past months and had to get rid of H. pylori in my system. Shoutout Fiona for the awesome recommendation for this interview episode from Mel Robbins podcast. I also have notes from my personal RD/RDN, who has been invaluable for guiding me to modify my eating habits cleanly and appropriately.
 
 Paying attention to keeping an iron gut has been critical in maintaining energy and vitality in almost every aspect of my life. I do not take all of these myself as this is simply a notes transcription of the information I was relayed. Please note I am not a medical professional, and this is not meant to be taken as medical advice.
 
@@ -24,10 +24,10 @@ Adopt a Mediterranean diet.
 
 ### Mel Robbins / Dr. Rajsree interview notes
 Four systems of the gut garden:
-1. motility - "irrigation system"; things should be moving through your gut move without getting slowed down or backed up
+1. motility - "irrigation system"; things should be moving through your gut without getting slowed down or backed up
     - to promote motility, ensure your bowels are 100% and complete every day (avoiding constipation)
         - magnesium at bedtime (e.g. magnesium citrate, magnesium glycinate, magnesium malate)
-            - magnesium citrate is a natural osmotic laxative - pulls water into your colon so that once you take it at bedtime, and when you wake up, your bowels go through
+            - magnesium citrate is a natural osmotic laxative - pulls water into your colon so that when you take it at bedtime, your bowels move when you wake up
         - prokinetic - activates cleaning waves in the gut (e.g. ginger)
 2. pollinators - "bees/butterflies"; need sufficient digestive enzymes, stomach acid, and bile to break down food
     - high-potency digestive enzymes before or after meals to help break down food (proteins, fat, carbs) better so you do not get bloated

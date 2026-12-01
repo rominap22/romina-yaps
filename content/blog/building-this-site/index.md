@@ -36,7 +36,7 @@ Note: some guides omit the full path. You need `/imfing/hextra.git`.
 hugo server --bind=0.0.0.0
 ```
 
-Enter `http://localhost:1313/romina-yaps/` in your CLI to preview locally.
+Enter `http://localhost:1313/romina-yaps/` in your browser to preview locally.
 
 ## Deployment
 
@@ -54,7 +54,7 @@ The workflow checks out with `submodules: recursive`, runs `hugo --gc --minify`,
 Things I had to fix:
 
 - **Pages source:** Go to repo **Settings > Pages** and switch source to **GitHub Actions**.
-- **Deploy action:** The guide used `peaceiris/actions-gh-pages` (branch-based). I switched to `actions/deploy-pages` (native Pages). No extra branch is needed with this and works with the setting above.
+- **Deploy action:** The guide used `peaceiris/actions-gh-pages` (branch-based). I switched to `actions/deploy-pages` (native Pages). This needs no extra branch and works with the setting above.
 - **Permissions:** The job needs `pages: write` and `id-token: write` to execute successfully.
 
 ## Customization
@@ -63,4 +63,4 @@ All overrides live in `layouts/` and `assets/css/custom.css` so as to never touc
 
 ## Result
 
-The site is live at [rominap22.github.io](https://rominap22.github.io).
+The site is live at [rominap22.github.io](https://rominap22.github.io/romina-yaps/).
