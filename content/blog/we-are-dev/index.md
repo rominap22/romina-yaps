@@ -19,3 +19,5 @@ This was a demo made for the WeAreDevelopers World Congress North America 2026.<
 ## Additional References
 - [Building a Harness with Jev](https://www.langchain.com/blog/building-a-harness-with-jev)
 - [Jev on AWS](https://builder.aws.com/content/3K0rpiZCCJzqYrmxpWFuJtGotsx/jev-on-aws-building-fast-ai-decision-layers-with-aws)
+- [How to build a harness with Jev - LangChain x TypeSafe conversation](https://www.youtube.com/watch?v=HHUsHkYhkcM)
+- [Introducing System One Models & Jev](https://typesafe.ai/blog/introducing-system-one-models-and-jev)
