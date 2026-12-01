@@ -29,11 +29,12 @@
         {{- $pagerSize := site.Params.blog.list.pagerSize | default 10 -}}
         {{- $paginator := .Paginate $pages $pagerSize -}}
         {{- range $paginator.Pages }}
-          {{- $category := "" -}}
-          {{- with .Params.categories }}
-            {{- $category = lower (index . 0) -}}
+          {{- /* Space-separated list of all categories so a post shows under each one */ -}}
+          {{- $categories := slice -}}
+          {{- range .Params.categories }}
+            {{- $categories = $categories | append (urlize .) -}}
           {{- end }}
-          <div class="post-card" data-category="{{ $category }}">
+          <div class="post-card" data-category="{{ delimit $categories " " }}">
             <h3>
               <a style="color: inherit; text-decoration: none;" class="hx:block hx:font-semibold hx:text-2xl" href="{{ .RelPermalink }}">{{ .Title }}</a>
             </h3>
@@ -81,7 +82,8 @@
 
                 var category = btn.getAttribute('data-category');
                 posts.forEach(function(post) {
-                  if (category === 'all' || post.getAttribute('data-category') === category) {
+                  var postCategories = (post.getAttribute('data-category') || '').split(' ');
+                  if (category === 'all' || postCategories.indexOf(category) !== -1) {
                     post.style.display = '';
                   } else {
                     post.style.display = 'none';
