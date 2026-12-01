@@ -10,22 +10,33 @@ image: "aws-mlu.png"
 
 ## AI Fundamentals
 
+
 ## Agentic AI
 ### Agentic AI: Essential Concepts for Builders (AGESS)
+
 ### Agentic AI Applications: From Concept to Code
+
 
 ## Generative AI
 ### Building Generative AI Applications on Amazon Bedrock
+Bedrock Converse API - unified interface that lets you access foundation models without model-specific code, so you can switch between models as your needs evolve
+
 ### Optimizing Generative AI Applications on Amazon Bedrock
+
 ### LLM Evaluation
+
 ### Operationalizing Generative AI with LLMOps
 
 ## Responsible AI
 ### Foundations
+
 ### Governance
+
 ### Transparency
+
 ### Security & Privacy
 
 ## Additional Resources
 ### Jupyter Notebooks for MLU Students
+
 ### Mathematical Fundamentals for Machine Learning
