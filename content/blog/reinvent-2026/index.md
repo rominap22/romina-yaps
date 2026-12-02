@@ -1,6 +1,6 @@
 ---
 title: "AWS re:Invent 2026 Livestream: Releases, Notes, and Takeaways"
-date: 2026-12-01
+date: 2026-12-02
 description: "My notes from the AWS re:Invent 2026 livestream, covering new releases, session notes, and key takeaways from each keynote."
 tags: ["aws", "reinvent", "conference", "events", "artificial-intelligence", "machine-learning"]
 categories: ["Engineering"]
@@ -37,21 +37,206 @@ categories: ["Engineering"]
 | | budgets and alerts |
 | | cost per outcome |
 
-## What AI can't automate
+## <mark> What AI can't automate</mark>
 - 
 
-## A leader's guide to modernizing systems for AI, with AI
+## <mark> A leader's guide to modernizing systems for AI, with AI</mark>
 - 
 
-## Beyond capability: designing AI for an era of privacy and trust
+## <mark> Beyond capability: designing AI for an era of privacy and trust</mark>
 - 
 
-## A leader's guide to advanced team models in an agentic world
+## <mark> A leader's guide to advanced team models in an agentic world</mark>
 - 
 
-## Developer Keynote
+## <mark> Developer Keynote</mark>
 - 
 
 ## CEO Keynote
-- 
+![Agent Platform](images/agentplatform.png)
+- Need capacity for scale and resilient security
+- AWS Nitro has {{< def term="ZOA" >}}Zero Operator Access{{< /def >}}, so even Amazon employees cannot access your data
+    - AWS Nitro Sandboxes bring hardware isolation to pod (ECS/EKS) level
+- Why NVIDIA on AWS?
+    - enhanced security with AWS Nitro
+    - highly consistent performance with Elastic Fabric Adapter (EFA)
+    - proximiy of workloads and data storage
+    - P7 Vera Rubin and P7 Rubin UltraServers available
+- DuckLabs
+    - DuckDB Scales - consistent data query language and open-source
+    - Amazon Athena powered by DuckDB
+    - Graviton in AWS Glue (few-second provisioning in Amazon Redshift Serverless)
+- Ideal data foundation for agents
+    - simplified querying
+    - speed
+    - efficiency
+    - data understanding
+- AWS Context - shared business knowledge for agents at scale
+    - context is shared (semantic layer, business terms, etc.) and linked to valid join keys, trusted queries, definitions, etc.
+    - context graph
+    - shared learning
+    - free context graph creation, storage, and agent units for AWS customers
+    - works with Amazon Aurora, DynamoDB, Athena, Redshift, S3 Tables
+    - data sources: Amazon SageMaker, MSK Clusters & Topics, Kinesis Data Streams, Glue Streaming Schema Registry, Data Firehose
+    - third-party catalogs: Snowflake, Databricks
+    - features:
+        - ontologies
+        - feedback loop
+        - context agent
+    - supercharges agentic software development
+        - will support code repositories in 2027
+- Inference
+    ![Bedrock Inference](images/bedrockinference.png)
+- Amazon Ergo - fast, cost-effective frontier model for software engineering and agentic workflows
+    - runs on Trainium3 on Amazon Bedrock
+    - \>400 {{< def term="OTPS" >}}Output Tokens Per Second{{< /def >}}
+    - $1/{{< def term="M" >}}Million{{< /def >}} input tokens
+    - $3/M output tokens
+    - vs. Opus 5.5: 3.5x faster, 1/10<sup>th</sup> the cost
+    - customizable open weights model
+        - on Hugging Face
+        - optimized for vLLM and SGLang
+- "Frontier" = intelligence + cost + speed
+    - model: Amazon Ergo (disciplined science and engineering)
+    - software: Neuron + inference stack (inference optimized for Trainium3)
+    - hardware: Trainium3 (purpose-built AI acceleration)
+- Prefill and decode
+    - prefill is compute-bound, decode is memory-bound
+    - SRAM (Static Random Access Memory) - on-chip memory
+    - HBM (High Bandwidth Memory)
+- Trainium3SR with SRAM-based chips to offload decode phase of inference workload
+    - specialized AI chip and system for inference
+    - fully integrated stack for {{< def term="disaggregated" >}}prefill and decode on separate hardware pools{{< /def >}} inference
+    - Ergo Turbo Mode (2200 output tokens per second) on Trainium3SR in Amazon Bedrock
+- Bedrock Gateway - govern all AI requests centrally
+    ![Bedrock Gateway](images/bedrockgateway.png)
+    - track users, control models, enforce budgets
+    - connects to identity provider (IAM, Okta, etc)
+    - tie every request to a user or application identity
+    - control who can use which model
+    - manage spend across every user and group with an enforceable budget
+- Bedrock AgentCore - build, deploy, and operate highly capable agents, securely, at scale
+    - for trusting to run your agent autonomously
+    - SCOPE
+        - provide each workload, including AI agents and sub-agents, its own verifiable identity with credentials that work across AWS and multi-cloud environments
+    - KNOW
+        - automated reasoning - understanding and analyzing systems with mathematical logic (e.g. IAM Access Analyzer, S3 Block Public Access, VPC Reachability Analyzer, VPC Network Access Analyzer, Verified Permissions - Cedar, AWS Nitro - Isolation Engine)
+    - BOUND
+        - LLMs + Automated Reasoning = controlled agents?
+        - AWS Greenlight - automated reasoning service that keeps agents in bounds and on task
+            - define and drove the rules, then it recommends the right set of additional rules
+            - reconcile rule interactions
+            - enforcing rules (e.g. attach to gateway, sandbox, Strands box)
+            - improves rules over time
+    - OBSERVE
+        - Amazon CloudWatch Omni - any framework, tracks observability metrics like latency, agent reasoning calls, etc.
+        - AWS Assurance - stay audit-ready with AI-powered continuous monitoring
+            - reduce audit prep - map evidence to 15+ frameworks or custom ones
+            - gain full AWS environment visibility - scan 600+ resource types continuously
+            - monitor AI agents - surface compliance drift in agents built on AgentCore
+- Agents from AWS: Amazon Quick, Connect, Transform, Kiro, Continuum
+    - Quick now has native support for docs, sheets, and slides
+- AWS Continuum - autonomous security at machine speed
+    - built with most advanced models
+    - combines AWS security signals and insights with your org's unique context
+    - reduces signal-to-noise ratio
+        - finds out what is exploitable before flagging and by putting in a sandbox to test
+    - {{< def term="shift-left" >}}practice of integrating security testing, controls, and threat modeling into the earliest stages of the software development lifecycle (SDLC)—such as planning, design, coding, and building—rather than waiting until deployment or production approach{{< /def >}} and catch code vulnerabilities, then creates a mergeable PR to remediate
+- AWS Continuum for software supply chain
+    - securing your open-source code
+    - block malicious open source packages before they install
+    - can be as a used as a proxy for applications, plugin for IDEs, etc.
+- AWS Continuum for agents
+    - getting the right security around _every agent_
+    - discover AI agents running across your clouds, including shadow agents
+- AWS Continuum for threats
+    - detect, investigate and respond to active threats
+    - Runs pentests continuously to surface fixes
 
+## How AI agents are changing the way engineering teams work
+- Main prediction/takeaway is that developers will be tasked with building agentic systems into their projects
+
+
+## <mark> Automate Investigations to Resolve Application Failures with AWS DevOps Agent</mark>
+
+## <mark> A leader's guide to moving from AI investment gridlock to acceleration</mark>
+
+## Data and AI Keynote
+### Data
+- Aurora is agent-ready
+- Database branching for Aurora PostgreSQL
+    - test database changes at AI speed with isolated, secure copies of production data
+- Data groups for Amazon Aurora
+    - fine-grained control over how your tenant data is organized
+- PostgreSQL integration with S3 Tables for Amazon Aurora
+    - data is ready within minutes in Athena, EMR, Redshift, or any compatible engine
+### Analytics
+- Know what data you have and how to find it
+- Build with your data, not around it
+- Protect your data, at the data
+- Need the catalog with freedom to try another approach
+- Need your metadata available as data
+- Needs to be fast
+- How {{< def term="DuckDB" >}}universal data wrangling tool{{< /def >}} works:
+    - parallelized and vectorized processing read in batches (each batch fits in CPU cache - fast since it is on cache) --> 100% CPU utilization
+- Access control
+   ![Access control example](images/access-analytics.png)
+    - grant stored on object
+    - S3 does not need to understand policy
+    - can accept/refuse based on trusted engine
+    - storage is the data perimeter
+    - you choose who is trusted
+    - open is necessary, but not sufficient
+### Context
+- Stale definitions, etc.
+- AWS Context - builds context graph from Glue Data Catalog and builds ontology
+    - traceable, end-to-end
+    - business knowledge is your content, stays in your account
+- AWS Ops Agents - command center for agent-driven operations
+    - catch potential product issues before they deploy
+    - move from investigation to resolution faster with actions you approve
+    - go deeper with human expertise
+
+## A leader's guide to security at the speed of AI, powered by Mythos
+- Hand-picked researchers and frontier models in one room, hunting the hardest bugs
+- Frontier models wrapped in automation, scanning the portfolio every night
+    - model proposes candidate issues
+    - challenge and remove duplicates
+    - prove issue is real
+    - write a proposed fix
+    - builder reviews and ships
+    - every outcome becomes a label
+
+## A leader’s guide to governing AI, on behalf of humans
+- Reasoning by analogy - using something you already understand to figure out something new, because two seem alike
+- Reasoning by first principles - breaking something down to its base level components to understand what makes up its structure and how things fit together to work
+- Why Agentic AI is disruptive
+    - a new tool that can reason, plan, and problem solve
+    - the economics around the tool have made it accessible
+    - not just generating content but also making decisions and acting with agency
+- Governance - encompasses system by which an org is controlled and operates, and the mechanisms by which it and its people are held to account
+    - policies
+    - procedures
+    -roles and accountability
+    - controls
+    - observability and measurement
+    - enforcement
+    - audit and assurance
+- Governance process on AI
+    - set the policy
+    - control approvals
+    - define permissions
+    - enable visibility
+    - enforce accountability
+    - tighten governance
+    
+
+## Architects of literacy: Building AI tools for the next generation
+
+## <mark> A leader’s guide to master AI-native software development </mark>
+
+## <mark> Build Reliable AI Agents on AWS with Amazon SageMaker AI and Amazon Bedrock </mark>
+
+## <mark> Who gets to decide the future? </mark>
+
+## <mark> A leader's guide to reimagining complex business processes with agents </mark>
