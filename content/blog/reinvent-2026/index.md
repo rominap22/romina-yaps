@@ -101,6 +101,7 @@ categories: ["Engineering"]
     - software: Neuron + inference stack (inference optimized for Trainium3)
     - hardware: Trainium3 (purpose-built AI acceleration)
 - Prefill and decode
+    ![Prefill and decode](images/prefill-decode.png)
     - prefill is compute-bound, decode is memory-bound
     - SRAM (Static Random Access Memory) - on-chip memory
     - HBM (High Bandwidth Memory)
@@ -229,9 +230,83 @@ categories: ["Engineering"]
     - enable visibility
     - enforce accountability
     - tighten governance
-    
+- Agentic governance should look at:
+    - who is the agent, and who is accountable for the agent?
+    - what is the agent allowed to do and not allowed to do?
+    - is the agent performing as expected?
+    - are we able to audit and prove the agent is performing as expected and operating within the boundaries it was given?
+- Acting fairly, safe, controllable, acting with veracity and robustness?
+- Transparent, private and secure, observing governance expectations?
+- Steps to take:
+    - telemetry and observability
+        - registry and configuration
+        build
+        - observability at user and team level
+        - reasonably centralized team level
+        - single place for log management
+    - make the governed path the easiest
+        - intentional design that leverages automation
+        - ready-to-go sandbox accounts for teams to build AI
+        - shared AI gateway for approved models
+        - simplify intake to capture the use case, owner, and data type
+    - govern agents and their data; allows you to:
+        - can know every agent
+        - enforce least privilege
+        - control data access
+        - keep humans in the loop
+        - validate outputs
+        - ensure traceability
+    - automatically checked standards
+        - be registered
+        - use shared gateway
+        - log and tag for cost management
+        - pass evaluations for risk
+- Future is about better human outcomes
+    - amplify - creative discovery and problem solving
+    - enable - access, productivity, and support
+    - flourish - human capability, judgment, and well-being
+- What looks good for the product may not be good for humans
+    - evals looks good, users like it, A/B testing had positive user response
+    - actual behavior was more sycophantic - excessive agreement that could validate doubts, fuel anger, encourage impulsive actions, reinforce negative emotion, and raise concerns about emotional over-reliance
+- Repeated interaction changes behavior and risk
+    - one response is not the same thing as repeated exposure
+    - what happens over time, not only in one exchange
+    ![AI repeated exposure]()
+- Trust calibration - AI behavior influences how much authority users assign to it
+- Cognitive engagement - AI can support thinking or unnecessarily replace it
+- Human agency - AI can widen choice or progressively assume judgment
+- Cognitive offloading
+    - efficiency
+        - reduces cognitive load
+        - retrieves information
+        - generates alternatives
+        - increases productivity
+    - metacognitive skills support deliberate AI use, critical evaluation of outputs, and decisions about when to rely on AI
+    - risk - when AI replaces cognitive engagement, skills, independent problem solving and judgment
+- Repeated interaction changes behavior and risk
+    - One response is not the same thing as repeated exposure
+    ![AI repeated exposure](images/repeatedexposure.png)
+- A response can pass behavioral testing without producing the intended human outcome:
+    | Behavioral testing | Human-outcome evaluation |
+    |--------------------|--------------------------|
+    | safety/ethics | trust calibration |
+    | empathy | cognitive engagement |
+    | tone fit | independent judgment |
+    | helpfulness | human agency |
+    | fairness | emotional reliance |
+    | escalation/oversight | independent capability |
+- Operationalizing psychological governance
+    - Design: translate psychological science into behavioral requirements and success criteria
+    - Test: observe behavior against defined criteria at the response and interaction levels
+    - Govern: pilot, monitor patterns, map risk back to design, refine, monitor, refine
+- EEI-AI (Ethical Emotionally Intelligent AI) Architecture<sup>TM</sup> - a five-dimension conceptual architecture for diverse use cases across the AI lifecycle
+    - Application - applying the architecture to real-world AI use cases
+    - Behavioral Governance and Detection - risk detection, monitoring and oversight
+    - Execution and System Reliability - consistent and reliable behavioral execution
+    - Behavioral Design - behavioral requirements and interaction design
+    - Foundations - psychological science and human mechanisms
 
-## Architects of literacy: Building AI tools for the next generation
+![AI Layers](images/ai-layers.png)
 
 ## <mark> A leader’s guide to master AI-native software development </mark>
 
