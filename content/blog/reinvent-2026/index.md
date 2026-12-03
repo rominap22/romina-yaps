@@ -42,7 +42,7 @@ categories: ["Engineering"]
 - Immersive experiences as a human via the _emotional connection_ for relatability
 - e.g. insurance company (goal: to sell insurance)
     - Build systems to help you for your _goal_
-- Do not get lost in the weeds, and do not lose sight of the big picture (e.g. when big data arose and people starting putting their data in Hadoop when sometimes a simple bash script could do the job on a small machine)
+- Do not get lost in the weeds, and do not lose sight of the big picture (e.g. when big data arose and people started putting their data in Hadoop when sometimes a simple bash script could do the job on a small machine)
 
 ## A leader's guide to modernizing systems for AI, with AI
 - Things to consider:
@@ -316,7 +316,7 @@ categories: ["Engineering"]
 - Repeated interaction changes behavior and risk
     - one response is not the same thing as repeated exposure
     - what happens over time, not only in one exchange
-    ![AI repeated exposure]()
+    ![AI repeated exposure](images/repeatedexposure.png)
 - Trust calibration - AI behavior influences how much authority users assign to it
 - Cognitive engagement - AI can support thinking or unnecessarily replace it
 - Human agency - AI can widen choice or progressively assume judgment
@@ -328,9 +328,6 @@ categories: ["Engineering"]
         - increases productivity
     - metacognitive skills support deliberate AI use, critical evaluation of outputs, and decisions about when to rely on AI
     - risk - when AI replaces cognitive engagement, skills, independent problem solving and judgment
-- Repeated interaction changes behavior and risk
-    - One response is not the same thing as repeated exposure
-    ![AI repeated exposure](images/repeatedexposure.png)
 - A response can pass behavioral testing without producing the intended human outcome:
     | Behavioral testing | Human-outcome evaluation |
     |--------------------|--------------------------|
