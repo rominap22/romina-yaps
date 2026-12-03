@@ -37,17 +37,62 @@ categories: ["Engineering"]
 | | budgets and alerts |
 | | cost per outcome |
 
-## <mark> What AI can't automate</mark>
-- 
+## What AI can't automate
+- Working with the human side of it
+- Immersive experiences as a human via the _emotional connection_ for relatability
+- e.g. insurance company (goal: to sell insurance)
+    - Build systems to help you for your _goal_
+- Do not get lost in the weeds, and do not lose sight of the big picture (e.g. when big data arose and people starting putting their data in Hadoop when sometimes a simple bash script could do the job on a small machine)
 
-## <mark> A leader's guide to modernizing systems for AI, with AI</mark>
-- 
+## A leader's guide to modernizing systems for AI, with AI
+- Things to consider:
+    - how well the code is understood
+    - extent of business pressure to change
+- Modernization triage matrix:
+    ![Modernization Matrix](images/mod-matrix.png)
+    - Most value unlocked from unlocking one slice at a time (e.g. one microservice) by working backwards from customer needs
 
-## <mark> Beyond capability: designing AI for an era of privacy and trust</mark>
-- 
+| What agents need from your systems | Legacy |
+|------------------------------------|--------|
+| API-first interfaces | functions exposed only via a UI |
+| observability | black box |
+| identity and trust | authentication and authorization usually hard-coded or session-based |
+| discoverability | no registry, no machine-readable docs |
+| externalized business rules | rules embedded in code |
+| governance and policy | did not exist when built |
+- Barriers to entry:
+    - nobody knows how the code works
+    - nobody can prove it matches
+    - discovery time kills the business use case
 
-## <mark> A leader's guide to advanced team models in an agentic world</mark>
-- 
+## Beyond capability: designing AI for an era of privacy and trust
+- Check for how AI can behave unexpectedly and make it as deterministic and predictable as possible
+- Think through trade-offs and intended behaviors
+- Transparency from consumer and org
+- Citing sources
+- Differential privacy measured as an {{< def term="epsilon" >}}a number that measures the maximum privacy loss—or how much a single person's data can change an AI model or query result. Think of it as a privacy budget: a smaller epsilon means stronger privacy (more random noise, less memorization of individuals), while a larger epsilon means weaker privacy and higher accuracy.{{< /def >}}
+- Govern based on values (certain data we won't create inference profiles from, etc.)
+- Decide your data, values/principles of company
+- Capturing the value
+
+## A leader's guide to advanced team models in an agentic world
+- Agent runs behind an _owner_
+- Good to have a containing structure of ~40 people, and one person on-call (then can have secondary, tertiary on-call, etc.)
+- Need judgement + structure + _mechanism_
+- Specify work, delegate to agent, then verify/test and ship
+- Find gaps in identity
+    - data discovery (zero-ETL on AWS)
+        - finding the right data - asset inventory, lineage, metadata enrichment
+        - give Catalog federation (can work with every AWS service, Glue gets data from our catalog)
+- Scaling governance
+    - protected data scanners
+    - codified and standardized policies
+    - automated data access approvals (>50% decided in seconds)
+- Crawled context (README files in catalog so agents can find and use for queries)
+- Curated context (agent COST.MD --> catalog)
+- Knowledge base
+- Make every database agent-ready the moment the app ships
+- Catalog, shared definitions, identity propagation
 
 ## <mark> Developer Keynote</mark>
 - 
