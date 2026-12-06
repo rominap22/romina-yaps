@@ -374,14 +374,14 @@ categories: ["Engineering"]
     - use all: AND
     - stored list: LEAF 
 - Focus on outcomes, democratized access, learning shared across the org, change through feedback
-- Challenge: domain experts and data specialists struggle to communicate effecively, and now agents on top of that make it harder
+- Challenge: domain experts and data specialists struggle to communicate effectively, and now agents on top of that make it harder
 - Metadata and data products matter more
 - How will this create measurable value?
 - Is this the most direct path?
 - How quickly can we deliver it?
 - Can an agent consume this without a human translating?
 - Data that belongs to everyone belongs to no one - no SLAs, quality scanners, etc.
-- Data as purpose-buily products for specific customers and outcomes (e.g. F1 data powered by AWS driving performance)
+- Data as purpose-built products for specific customers and outcomes (e.g. F1 data powered by AWS driving performance)
 - Data product
     - raw data - requires processing to use
     - agent-ready data products - content-rich and discoverable
@@ -390,7 +390,7 @@ categories: ["Engineering"]
         - designed with quality standards from inception
 - Data quality improves fastest through correction, not preparation
 - Your data has two layers:
-    - the "what" - databases, CRM, spreadheets
+    - the "what" - databases, CRM, spreadsheets
     - the "why" - emails, chats, meeting notes, procedures (context, connections, adaptability)
 - 3 things you agents need from your data:
     - machine readable structure
@@ -401,7 +401,7 @@ categories: ["Engineering"]
 - Breaking down data silos
     - create visibility into data assets across teams
     - establish protocols for controlled collaboration
-    - deploy Ooen data architectures with zero-ETL integrations
+    - deploy open data architectures with zero-ETL integrations
 - Context enriches the insights flow
 
 ## <mark> Signal and noise: Robin Thede interviews Arvind Narayanan </mark>
@@ -438,7 +438,7 @@ categories: ["Engineering"]
 - Verify correctness
 - Future of CS and AI is exciting, with new research challenges
 - Academia will continue to push the boundaries
-- Smaller models perform orders of magnitude better for specalized areas (e.g. atomic interactions)
+- Smaller models perform orders of magnitude better for specialized areas (e.g. atomic interactions)
 
 ## The Old Security Playbook Is Dead
 - Change is the only constant, so _prepare_ for change
