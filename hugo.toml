@@ -18,6 +18,10 @@ defaultContentLanguage = "en"
 
 [params.blog.list]
   displayTags = true
+[params.theme]
+  # Light mode only: no dark/system modes and no theme toggle
+  default = "light"
+  displayToggle = false
 
 [[menu.main]]
   name = "Technical Blog"
