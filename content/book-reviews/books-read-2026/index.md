@@ -1,5 +1,5 @@
 ---
-title: "Books I've Read in 2026"
+title: "Books I've Read in 2026 (WIP)"
 date: 2026-10-03
 description: "Book reviews for every category of the Santa Clara Library 26 in 2026 Reading Challenge, from classics like Crime and Punishment to Sapiens and Babel."
 tags: ["reading-list", "reading-challenge", "2026"]

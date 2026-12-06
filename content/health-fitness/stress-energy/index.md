@@ -1,5 +1,5 @@
 ---
-title: "Managing Stress and Energy"
+title: "Managing Stress and Energy (WIP)"
 date: 2026-12-03
 description: "Notes on how I manage stress and protect my energy, including sleep, movement, recovery, and daily habits that keep me steady during busy seasons."
 tags: ["stress-management", "energy", "habits", "wellness"]

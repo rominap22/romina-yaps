@@ -1,5 +1,5 @@
 ---
-title: "Advanced Cybersecurity (Stanford Online) Course Notes"
+title: "Advanced Cybersecurity (Stanford Online) Course Notes (WIP)"
 date: 2026-12-01
 description: "My course notes from Stanford Online's Cybersecurity for Professionals, covering core security concepts, threats, and defenses."
 tags: ["cybersecurity", "security", "stanford", "course-notes"]
