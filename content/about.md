@@ -13,4 +13,4 @@ Before this role, I interned at Amazon three times, twice at Amazon Devices (Lab
 
 I work primarily in Python, Java, and AWS infrastructure, and hold four AWS certifications (ML Specialty, Security Specialty, Developer Associate, and SA Associate).
 
-Outside of my technical work, I'm VP of Business Operations for Asians at Amazon SF Bay Area, coordinating events and promoting community across Bay Area offices. I'm also curious about neuroscience, philosophy, and how advertising shapes the way people think, which is partly why this site exists.
+Outside of my technical work, I'm VP of Business Operations for Asians at Amazon SF Bay Area, coordinating events and promoting community across Bay Area offices. I am very passionate about fitness, health, and reading. I'm also curious about neuroscience, psychology, and how advertising shapes the way people think, which is partly why this site exists.
