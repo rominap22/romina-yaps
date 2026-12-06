@@ -1,6 +1,6 @@
 ---
 title: "AWS re:Invent 2026 Livestream: Releases, Notes, and Takeaways"
-date: 2026-12-02
+date: 2026-12-03
 description: "My notes from the AWS re:Invent 2026 livestream, covering new releases, session notes, and key takeaways from each keynote."
 tags: ["aws", "reinvent", "conference", "events", "artificial-intelligence", "machine-learning"]
 categories: ["Engineering"]
@@ -350,6 +350,8 @@ categories: ["Engineering"]
 
 ![AI Layers](images/ai-layers.png)
 
+## <mark> Partner Keynote </mark>
+
 ## <mark> A leader’s guide to master AI-native software development </mark>
 
 ## <mark> Build Reliable AI Agents on AWS with Amazon SageMaker AI and Amazon Bedrock </mark>
@@ -357,3 +359,95 @@ categories: ["Engineering"]
 ## <mark> Who gets to decide the future? </mark>
 
 ## <mark> A leader's guide to reimagining complex business processes with agents </mark>
+
+## <mark> Technical Innovations Keynote </mark>
+- Anticipate constraints
+- Create smaller releaseable units (standardize modules for automation)
+- Improve useful work per resource
+- Trainium4 - up to 1,152 connected chips, performance improvements, etc.
+
+## A leader's guide to why agentic AI just made your data problem urgent
+- Customer value still drives technology, but your consumers have changed
+- Your data was designed for humans
+- Reduce stranded capacity with virtual machine dynamic templating
+    - choose one: XOR
+    - use all: AND
+    - stored list: LEAF 
+- Focus on outcomes, democratized access, learning shared across the org, change through feedback
+- Challenge: domain experts and data specialists struggle to communicate effecively, and now agents on top of that make it harder
+- Metadata and data products matter more
+- How will this create measurable value?
+- Is this the most direct path?
+- How quickly can we deliver it?
+- Can an agent consume this without a human translating?
+- Data that belongs to everyone belongs to no one - no SLAs, quality scanners, etc.
+- Data as purpose-buily products for specific customers and outcomes (e.g. F1 data powered by AWS driving performance)
+- Data product
+    - raw data - requires processing to use
+    - agent-ready data products - content-rich and discoverable
+        - purpose-built for specific customer needs
+        - owned by dedicated product manager
+        - designed with quality standards from inception
+- Data quality improves fastest through correction, not preparation
+- Your data has two layers:
+    - the "what" - databases, CRM, spreadheets
+    - the "why" - emails, chats, meeting notes, procedures (context, connections, adaptability)
+- 3 things you agents need from your data:
+    - machine readable structure
+    - semantics and relationships
+    - memory across interactions
+- Centralization for efficiency
+- Decentralization for domain expertise
+- Breaking down data silos
+    - create visibility into data assets across teams
+    - establish protocols for controlled collaboration
+    - deploy Ooen data architectures with zero-ETL integrations
+- Context enriches the insights flow
+
+## <mark> Signal and noise: Robin Thede interviews Arvind Narayanan </mark>
+
+## <mark> The Future of Security </mark>
+
+## Your new playbook: Operationalizing security in a world of AI
+- Prioritize what an attacker can reach
+- [MadPot](https://www.aboutamazon.com/news/aws/aws-madpot-ai-threat-intelligence) - global fleet of Honeypot networks
+    - runs sensors that mimic real AWS events and services
+    - can watch attackers and how they move through the system in a simulated environment
+- Importance of defense-in-depth
+- Try new capabilities in AWS Continuum
+- Internal Incident Response agent is now going to be open-source
+- Important to generate the code change that solves the underlying issue checked against the security bar
+
+## <mark> EC2 at 20: Rebuilding the control plane while it is running </mark>
+
+## <mark> How AI is Changing Everything (Computer Systems, Education, Driving, and More) </mark>
+![insert slide ON PEOPLE]()
+- Representation Learning (e.g. AI completing {{< def term="AlphaGo game" >}}landmark AI program developed by Google DeepMind that became the first computer program to defeat a human professional Go player without a handicap on a full-sized 19×19 board{{< /def >}})
+    - applications in medicine, automotive, etc.
+    - LLMs repeat this lesson for text
+    - Do not model all possible text documents
+    - Instead, learn an abstraction of how text behaves from many examples
+    - e.g. Mobility Foundation Model (MFM) - distilling raw trip sensor data into rick context for broad insights (Cambridge Mobile Telematics Trip data --> MFM)
+    ![MFM example](images/mfm.png)
+    - clusters have high correlations with those types of behaviors
+- Intelligence in the model enables greater differentiation
+[bunch of images]()
+- Conflicting things in enterprise knowledge bases
+    - incremental consistency - rerun only checks on the facts that change
+[bunch of images]()
+- Verify correctness
+- Future of CS and AI is exciting, with new research challenges
+- Academia will continue to push the boundaries
+- Smaller models perform orders of magnitude better for specalized areas (e.g. atomic interactions)
+
+## The Old Security Playbook Is Dead
+- Change is the only constant, so _prepare_ for change
+    - choose good partners
+- Do not invest in model-specific controls
+- Use deterministic controls implemented outside of the model since they are easier to reason about, are cheaper, and have lower latency
+- Rate of CVE disclosures going up, rate of patching going down
+- Opinionated tools that help people get things right trump policy
+
+
+## Game on: AI’s past, present, and future in video games, a chat with Shawn Layden
+
