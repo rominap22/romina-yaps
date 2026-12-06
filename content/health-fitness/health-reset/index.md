@@ -1,0 +1,73 @@
+---
+title: "Health Reset"
+date: 2026-12-06
+description: "Notes on CodeBasics webinar - \"45-Day Health Reset for Stronger 2027\""
+tags: ["health-reset", "wellness", "habits", "nutrition", "fitness"]
+---
+- Check in on your medical health regularly and for your parents (6 months, year, etc.) - bloodwork, etc
+- Sleep enough (adults need 7+ hours) and around your circadian rhythm
+    - quality of your sleep affects your circadian rhythm
+    - cell regeneration, mind recovery, hormonal balance
+- Walk enough steps in a day (at least 10k)
+- Give gap of 3 hours after eating before sleeping
+- If even 2 out of 3 things are on point but one is not (diet, sleep, exercise), it will not work
+- Data only helps if you act
+- Foundations of a healthy life
+    - sleep and recovery
+        - without an alarm for a week, find out when you naturally wake up and sleep - that is your sweet spot for sleep and recovery
+    - movement
+    - nutrition
+    - checkups
+- Plan your bedtime
+    - same times daily
+    - screens off early
+    - write out your mind dump before the end of your day if you need
+    - no late caffeine (even if does not affect sleep quantity or ability to fall asleep, it affects sleep _quality_)
+    - 7 to 9 hours
+- Recovery belongs in your routine
+    - short breaks
+    - correlation between people who sit for very long and those going into pre-diabetic stage (get checked if 25+ years)
+        - sugar in this case (from many foods you eat since they are broken down into sugar) without movement will not be utilized by muscle, will be stored in liver
+    - time outfoors
+    - talk to real people
+    - a hobby
+        - helps you neurologically
+        - helps towards recovery
+    - if struggling for weeks, talk to a professional
+- Movement
+    - 1 gym hour
+    - can go at least 2 days to the gym
+    - 150 mins a week, strength twice a week
+    - 30 mins to 1 hour strength training
+    - at least brisk walk 30 mins rest of the days
+    - strength training for bones and muscles, cardio for heart health, yoga for flexibility/mobility
+- Nutrition
+    - eat a balanced plate
+        - half: vegetables
+        - quarter: protein
+        - quarter: carbs
+        - plus fruit, water, and a little good fat
+    - contains macronutrients (proteins, carbs, fats) and micronutrients (vitamins and minerals from vegetables and fruit)
+- Preventive care
+    - have checks, especially for women 25+, for iron, Vitamin B12, Vitamin D3, etc.
+    - know your numbers, ask your doctor:
+        - blood pressure
+        - blood sugar
+        - cholesterol (need balance of LDL and HDL cholesterols)
+        - waist size
+        - teeth
+        - eyes
+- Action item: What is my weakest area? Why did it slip? What is one small change I can make?
+- Four rules that make habits stick:
+    - one habit at a time
+    - attach it to a routine
+    - keep a minimum version
+    - never miss twice
+    - keep it simple enough to never skip
+- Map out the next 45 days with habit checkpoints (START, BUILD, LOCK IN)
+    - track three things a day: sleep hours, steps, habit done?
+    - goal is a routine you can keep by day 45
+    - one habit I will reduce?
+    - Oone habit I will start?
+    - what I will do tomorrow?
+    - write it out; writing will reinforce it much better for your mind than an app
