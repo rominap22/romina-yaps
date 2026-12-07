@@ -52,6 +52,26 @@ defaultContentLanguage = "en"
   weight = 3
 
 [[menu.main]]
+  name = "Mind"
+  parent = "musings"
+  pageRef = "/mind"
+  weight = 4
+[[menu.main]]
+  name = "Money"
+  parent = "musings"
+  pageRef = "/money"
+  weight = 5
+[[menu.main]]
+  name = "Humanities"
+  parent = "musings"
+  pageRef = "/humanities"
+  weight = 6
+[[menu.main]]
+  name = "Science & Society"
+  parent = "musings"
+  pageRef = "/science-society"
+  weight = 7
+[[menu.main]]
   name = "About"
   pageRef = "/about"
   weight = 4
