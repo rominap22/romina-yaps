@@ -446,8 +446,23 @@ categories: ["Engineering"]
 - Do not invest in model-specific controls
 - Use deterministic controls implemented outside of the model since they are easier to reason about, are cheaper, and have lower latency
 - Rate of CVE disclosures going up, rate of patching going down
+- We are still service owners
+- AWS Security Response Service
+![Security incident response](images/incident-response.png)
 - Opinionated tools that help people get things right trump policy
-
+- Agents are great at using tools, and it is faster and cheaper than building from scratch
+    - Gets it right every time
+    - In the way your team builds
+- Tools grow <-> engineers grow
+    - e.g. CloudHound - discovers, assesses, plans and migrates server estates to AWS on one platform
+        - 7 min (50x faster than human)
+        - $0.91 ($8/hr)
+        - Better than entry level
+- In Amazon, we write PRFAQs, decision docs, etc.
+- Tools have to be built for agentic use
+    - great error handling, thorough documentation, narrow enough functionality that he models consistently use them well
+- Insist on human accountability
+- Ability to trace every agent action makes conversations with regulators much easier
 
 ## Game on: AI’s past, present, and future in video games, a chat with Shawn Layden
 
