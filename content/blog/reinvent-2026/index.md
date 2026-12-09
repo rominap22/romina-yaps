@@ -460,9 +460,9 @@ categories: ["Engineering"]
         - Better than entry level
 - In Amazon, we write PRFAQs, decision docs, etc.
 - Tools have to be built for agentic use
-    - great error handling, thorough documentation, narrow enough functionality that he models consistently use them well
+    - great error handling, thorough documentation, narrow enough functionality that the models consistently use them well
 - Insist on human accountability
 - Ability to trace every agent action makes conversations with regulators much easier
 
-## Game on: AI’s past, present, and future in video games, a chat with Shawn Layden
+
 
