@@ -147,13 +147,13 @@ categories: ["Engineering"]
 #### Attacker Lifecycle
 #### Mega Breaches
 
+## XACS134: AI Security
+
 ## XACS130: Using Cryptography Correctly
 
 ## XACS131: Writing Secure Code
 
 ## XACS133: Web Security
-
-## XACS134: AI Security
 
 ## XACS235: Cloud Security
 
