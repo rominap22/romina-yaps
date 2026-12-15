@@ -13,9 +13,11 @@ categories: ["Engineering"]
 Blocker: Cost
 - Inference is hard to move, and AI spend is hard to control
 - Key launches: Amazon Ergo, Bedrock Gateway, Smart Routing, AgentCore cost visibility, AWS Quick, Kiro Crew
+
 Blocker: Accuracy
 - Agents give wrong answers without business context
 - Key launches: AWS Context, Athena powered by DuckDB
+
 Blocker: Trust
 - Agents can't act with real authority safely
 - Key launches: AWS Continuum, IAM for agents + Greenlight, AWS Assurance
