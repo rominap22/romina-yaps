@@ -10,6 +10,15 @@ categories: ["Engineering"]
   .content th { background-color: #f7b267; color: #342f28; border-color: #e39a4c; }
   :root.dark .content th { background-color: #a85d12; color: #fff7ed; border-color: #c2701c; }
 </style>
+Blocker: Cost
+- Inference is hard to move, and AI spend is hard to control
+- Key launches: Amazon Ergo, Bedrock Gateway, Smart Routing, AgentCore cost visibility, AWS Quick, Kiro Crew
+Blocker: Accuracy
+- Agents give wrong answers without business context
+- Key launches: AWS Context, Athena powered by DuckDB
+Blocker: Trust
+- Agents can't act with real authority safely
+- Key launches: AWS Continuum, IAM for agents + Greenlight, AWS Assurance
 
 ## A leader's guide to predicting and proving AI value
 ### AI Cost
