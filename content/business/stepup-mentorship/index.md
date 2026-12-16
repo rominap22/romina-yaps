@@ -73,9 +73,21 @@ Now that you have a plan, check off which of the techniques below you want to us
 - [x] Give myself a small reward (e.g. a treat, a fun activity) when I've successfully reached out to someone about my goal.
 
 ## Meet Step Up (Course)
-- Career exploratio, professional development, and social emotional learning programs
+- Career exploration, professional development, and social emotional learning programs
 - Four pillars:
     - Mentorship first
     - Connect in a flash
     - Be kind
     - Show up
+
+## The 101 for Mentees (Course)
+- Respect mentors’ schedules + come to meetings on time and prepared
+- Be intentional with the goals you set for your professional and personal development.
+- Actively listen, engage, and be open to feedback
+- Acknowledge that everyone perceives situations, people, and events differently.
+- Mentors are here to share their knowledge and experience but are not an all-knowing authority.
+- Take a conscious and healthy interest in learning more about the ways in which others perceive the world differently than you do.
+- Know that other people’s reactions and judgments have a legitimate source – and that they make sense in the context of their own unique mix of cultural perspectives and identities.
+- Be empathetic and respectful, open, enthusiastic, and authentic as your true self – whomever that may be.
+- Turn on your notifications so you don’t miss communications from your mentors.
+- Have fun!
