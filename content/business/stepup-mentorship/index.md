@@ -71,3 +71,11 @@ Now that you have a plan, check off which of the techniques below you want to us
 - [ ] Put my plan for reaching out in my calendar as a reminder.
 - [x] Put my plan for reaching out in my to-do list or app so I can check it off when I'm done.
 - [x] Give myself a small reward (e.g. a treat, a fun activity) when I've successfully reached out to someone about my goal.
+
+## Meet Step Up (Course)
+- Career exploratio, professional development, and social emotional learning programs
+- Four pillars:
+    - Mentorship first
+    - Connect in a flash
+    - Be kind
+    - Show up
