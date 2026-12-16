@@ -66,6 +66,7 @@ categories: ["Engineering"]
         - something you have (tokens)
             - One-Time Password / Authentication App: new password each time user logs in / push notification / Bluetooth
             - Smart Card: tamper-resistance, stores secret information, entered into a card reader
+            - ATM Card
             - strength of authentication depends on difficulty of forging
         - something you are (biometrics)
             - effectiveness vs. social acceptance
@@ -143,6 +144,22 @@ categories: ["Engineering"]
     - e.g. Alice wants to prove to Trent that she did communicate with Bob
     - Generate evidence/receipts (digitally signed statements)
     - Often not implemented in practice, credit card companies become de facto third-party verifiers
+##### Concepts at work
+- Availability
+    - Amazon ensures its website is running 24/7
+- Authentication
+    - Bob authenticates himself to amazon.com
+    - amazon.com authenticates itself to Bob
+- Confidentiality
+    - Bob's browser and Blu-Ray-Factory web server set up an encrypted connection securely
+- Authorization
+    - Amazon consults database to check if Bob is authorized as a "Prime" user to get free shipping
+- Message/Data Integrity
+    - Checksums are sent as part of each TCP/IP packets exchanged (+SSL uses MACs)
+- Accountability
+    - Amazon logged that Bob placed an order for "Foundations of Security"
+- Non-repudiation
+    - Typically non-provided with websites since TTP required
 #### Common Attacks
 #### Attacker Lifecycle
 #### Mega Breaches
