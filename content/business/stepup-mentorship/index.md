@@ -63,3 +63,11 @@ tags: ["mentorship", "stepup", "career", "professional-development"]
     - Ask for help!!
 - What would you say to yourself that would help you still reach your goal?
     - You don't have to be perfect; you just have to start.
+- What is your favorite tip for dealing with setbacks?
+    - Staying physically active, feel the emotions, then reflect on what lessons can be learned from there.
+
+Now that you have a plan, check off which of the techniques below you want to use to improve your odds of following through.
+- [x] Choose an accountability partner who I will tell my plan so they can follow up and encourage me to follow through.
+- [ ] Put my plan for reaching out in my calendar as a reminder.
+- [x] Put my plan for reaching out in my to-do list or app so I can check it off when I'm done.
+- [x] Give myself a small reward (e.g. a treat, a fun activity) when I've successfully reached out to someone about my goal.
