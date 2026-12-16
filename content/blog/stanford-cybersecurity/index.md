@@ -135,7 +135,7 @@ categories: ["Engineering"]
         - Add redundancy to remove single point of failure
         - Multiple tracks (can also be used to test patches)
         - Impose "limits" that legitimate users can use
-    - Goal of DoS (Denial of Service) attacks are to reduce availability
+    - Goal of DoS (Denial of Service) attacks is to reduce availability
         - Malware used to send excessive traffic to victim site
         - Overwhelmed servers cannot process legitimate traffic
 - Non-repudiation
