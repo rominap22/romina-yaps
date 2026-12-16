@@ -159,7 +159,7 @@ categories: ["Engineering"]
 - Accountability
     - Amazon logged that Bob placed an order for "Foundations of Security"
 - Non-repudiation
-    - Typically non-provided with websites since TTP required
+    - Typically not provided with websites since TTP required
 #### Common Attacks
 #### Attacker Lifecycle
 #### Mega Breaches
