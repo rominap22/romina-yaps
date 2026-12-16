@@ -1,7 +1,7 @@
 ---
-title: "AWS re:Invent 2026 Livestream: Releases, Notes, and Takeaways"
+title: "AWS re:Invent 2026: Releases, Notes, and Takeaways"
 date: 2026-12-03
-description: "My notes from the AWS re:Invent 2026 livestream, covering new releases, session notes, and key takeaways from each keynote."
+description: "My notes from the AWS re:Invent 2026 livestream and org notes, covering new releases, session notes, and key takeaways."
 tags: ["aws", "reinvent", "conference", "events", "artificial-intelligence", "machine-learning"]
 categories: ["Engineering"]
 ---
@@ -274,7 +274,7 @@ Blocker: Trust
 - Governance - encompasses system by which an org is controlled and operates, and the mechanisms by which it and its people are held to account
     - policies
     - procedures
-    -roles and accountability
+    - roles and accountability
     - controls
     - observability and measurement
     - enforcement
@@ -322,7 +322,7 @@ Blocker: Trust
     - enable - access, productivity, and support
     - flourish - human capability, judgment, and well-being
 - What looks good for the product may not be good for humans
-    - evals looks good, users like it, A/B testing had positive user response
+    - evals look good, users like it, A/B testing had positive user response
     - actual behavior was more sycophantic - excessive agreement that could validate doubts, fuel anger, encourage impulsive actions, reinforce negative emotion, and raise concerns about emotional over-reliance
 - Repeated interaction changes behavior and risk
     - one response is not the same thing as repeated exposure
