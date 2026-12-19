@@ -475,5 +475,21 @@ Blocker: Trust
 - Insist on human accountability
 - Ability to trace every agent action makes conversations with regulators much easier
 
+## <mark> What makes a model trustworthy? </mark>
 
+## Built for people: Frontline AI with the Now Go Build CTO Fellows
+- Choosing when to use AI:
+    - Listening to people on the ground
+    - As a means to _connect_ the things that are human
+    - Sometimes you need a simple decision tree
+    - As a second brain and context store, tribal knowledge, etc.
+- Verified information, trust, and privacy:
+    - Peer-reviewed literature is important
+    - Being transparent on where AI was used and human-in-the-loop for customer data, prescriptive guidance, etc.
+- Where AI is making a difference:
+    - Scaling to localized audiences
+    - Personalized recommendations based on surface-level criteria
+    - Research and translation tool; as a cowork companion
+    - Context-based domain experts
+- Test the AI over and over
 
