@@ -1,6 +1,6 @@
 ---
 title: "AWS re:Invent 2026: Releases, Notes, and Takeaways"
-date: 2026-12-03
+date: 2026-12-05
 description: "My notes from the AWS re:Invent 2026 livestream and org notes, covering new releases, session notes, and key takeaways."
 tags: ["aws", "reinvent", "conference", "events", "artificial-intelligence", "machine-learning"]
 categories: ["Engineering"]
@@ -476,6 +476,10 @@ Blocker: Trust
 - Ability to trace every agent action makes conversations with regulators much easier
 
 ## <mark> What makes a model trustworthy? </mark>
+- Should not trust the model, should collect evidence and data points
+- Ability to quantify and bound the risks
+- Is dependable with transparency about how they operate
+- 
 
 ## Built for people: Frontline AI with the Now Go Build CTO Fellows
 - Choosing when to use AI:
