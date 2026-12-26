@@ -41,11 +41,7 @@ Ollama serves the model _and_ runs inference on your Mac. Serving means Ollama e
    ```
 
 
-##### 3. Build a custom app
-
-##### 4. Add tool calling
-
-##### 5. Build a race finder with a local Python tool
+##### 3. Build a custom app with tool calling
 
 I built a Streamlit app that runs Gemma 4 E2B locally through Ollama. The app has two tabs:
 
